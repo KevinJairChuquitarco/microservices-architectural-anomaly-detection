@@ -1,0 +1,4 @@
+Feature Set,Number of Features,Model,Accuracy,Macro-Precision,Macro-Recall,Macro-F1,Balanced Accuracy,MCC
+21 Original,21,Decision Tree,91.81,72.9,59.31,63.4,59.31,54.23
+27 Combined,27,Decision Tree,92.09,72.58,61.53,64.82,61.53,56.35
+6 Derived,6,Random Forest,87.85,58.19,41.15,42.13,41.15,29.26
